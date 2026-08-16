@@ -1,6 +1,3 @@
-# PDF_tips_in_programming_and_others
-I did some PDF tips in programming, in spanish, soon in english and more languages.
-
 # PDF Tips in Programming and Others
 
 Colección de **cheat sheets y guías rápidas en PDF** sobre programación, herramientas de desarrollo, Linux y otras tecnologías.
